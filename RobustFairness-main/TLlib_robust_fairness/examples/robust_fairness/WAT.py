@@ -1,9 +1,3 @@
-"""
-Worst-class Adversarial Training (WAT) for OfficeHome dataset with ResNet50
-Adapted from WAT/worst_class_adversarial_train.py for TLlib framework
-
-@author: Adapted for TLlib framework
-"""
 import random
 import time
 import warnings

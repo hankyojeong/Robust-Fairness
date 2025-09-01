@@ -4,10 +4,13 @@
 """
 import os
 import warnings
-from typing import Optional, Callable, Tuple, Any, List, Iterable
+from typing import Optional, Callable, Tuple, Any, List, Iterable, TypeVar
 import bisect
 
-from torch.utils.data.dataset import Dataset, T_co, IterableDataset
+# from torch.utils.data.dataset import Dataset, T_co, IterableDataset
+from torch.utils.data.dataset import Dataset, IterableDataset
+T_co = TypeVar('T_co', covariant=True)
+
 import torchvision.datasets as datasets
 from torchvision.datasets.folder import default_loader
 
