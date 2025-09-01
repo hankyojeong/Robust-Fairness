@@ -1,0 +1,128 @@
+EXAMPLES FOR ROBUST FAIRNESS
+####
+
+python3 wat.py data/officehome -a resnet50 --log logs/wat/OfficeHome_Rw_Rw_eps_12_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.047 --step_size 0.0117 --pre_eps 0.0 --epochs 10 --gpu 1 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+
+
+
+
+
+EXAMPLES FOR TRANSFER LEARNING
+####
+
+python3 trades.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/trades/OfficeHome_Rw_Rw_eps_12_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.047 --step_size 0.0117 --pre_eps 0.0 --epochs 10 --gpu 1 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 trades.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/trades/OfficeHome_Rw_Rw_eps_12_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.047 --step_size 0.0117 --pre_eps 0.0 --epochs 10 --gpu 1 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test;
+
+python3 trades.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/trades/OfficeHome_Rw_Rw_eps_12_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.047 --step_size 0.0117 --pre_eps 1.0 --epochs 10 --gpu 3 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 trades.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/trades/OfficeHome_Rw_Rw_eps_12_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.047 --step_size 0.0117 --pre_eps 1.0 --epochs 10 --gpu 3 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test;
+
+####
+
+
+python3 trades.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/trades/OfficeHome_Rw_Rw_eps_16_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.06274 --step_size 0.01568 --pre_eps 0.0 --epochs 10 --gpu 0 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 trades.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/trades/OfficeHome_Rw_Rw_eps_16_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.06274 --step_size 0.01568 --pre_eps 0.0 --epochs 10 --gpu 0 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test;
+
+python3 trades.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/trades/OfficeHome_Rw_Rw_eps_16_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.06274 --step_size 0.01568 --pre_eps 1.0 --epochs 10 --gpu 1 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 trades.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/trades/OfficeHome_Rw_Rw_eps_16_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.06274 --step_size 0.01568 --pre_eps 1.0 --epochs 10 --gpu 1 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test;
+
+
+python3 trades.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/trades/OfficeHome_Rw_Rw_eps_14_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.0549 --step_size 0.0137 --pre_eps 0.0 --epochs 10 --gpu 2 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 trades.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/trades/OfficeHome_Rw_Rw_eps_14_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.0549 --step_size 0.0137 --pre_eps 0.0 --epochs 10 --gpu 2 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test;
+
+python3 trades.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/trades/OfficeHome_Rw_Rw_eps_14_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.0549 --step_size 0.0137 --pre_eps 1.0 --epochs 10 --gpu 3 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 trades.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/trades/OfficeHome_Rw_Rw_eps_14_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.0549 --step_size 0.0137 --pre_eps 1.0 --epochs 10 --gpu 3 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test;
+
+####
+
+python3 pgd_at.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/pgd/OfficeHome_Rw_Rw_eps_16_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.06274 --step_size 0.01568 --pre_eps 0.0 --epochs 10 --gpu 0 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 pgd_at.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/pgd/OfficeHome_Rw_Rw_eps_16_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.06274 --step_size 0.01568 --pre_eps 0.0 --epochs 10 --gpu 0 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test;
+
+python3 pgd_at.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/pgd/OfficeHome_Rw_Rw_eps_16_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.06274 --step_size 0.01568 --pre_eps 1.0 --epochs 10 --gpu 1 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 pgd_at.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/pgd/OfficeHome_Rw_Rw_eps_16_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.06274 --step_size 0.01568 --pre_eps 1.0 --epochs 10 --gpu 1 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test;
+
+
+python3 pgd_at.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/pgd/OfficeHome_Rw_Rw_eps_14_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.0549 --step_size 0.0137 --pre_eps 0.0 --epochs 10 --gpu 2 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 pgd_at.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/pgd/OfficeHome_Rw_Rw_eps_14_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.0549 --step_size 0.0137 --pre_eps 0.0 --epochs 10 --gpu 2 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test;
+
+python3 pgd_at.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/pgd/OfficeHome_Rw_Rw_eps_14_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.0549 --step_size 0.0137 --pre_eps 1.0 --epochs 10 --gpu 3 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 pgd_at.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/pgd/OfficeHome_Rw_Rw_eps_14_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.0549 --step_size 0.0137 --pre_eps 1.0 --epochs 10 --gpu 3 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test;
+
+
+#### 
+
+python3 arow.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/arow/OfficeHome_Rw_Rw_eps_16_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.06274 --step_size 0.01568 --pre_eps 0.0 --epochs 10 --gpu 1 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 arow.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/arow/OfficeHome_Rw_Rw_eps_16_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.06274 --step_size 0.01568 --pre_eps 1.0 --epochs 10 --gpu 1 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 arow.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/arow/OfficeHome_Rw_Rw_eps_16_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.06274 --step_size 0.01568 --pre_eps 0.0 --epochs 10 --gpu 1 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test --per-class-eval;
+python3 arow.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/arow/OfficeHome_Rw_Rw_eps_16_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.06274 --step_size 0.01568 --pre_eps 1.0 --epochs 10 --gpu 1 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test --per-class-eval;
+
+
+python3 arow.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/arow/OfficeHome_Rw_Rw_eps_14_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.0549 --step_size 0.0137 --pre_eps 0.0 --epochs 10 --gpu 3 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 arow.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/arow/OfficeHome_Rw_Rw_eps_14_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.0549 --step_size 0.0137 --pre_eps 1.0 --epochs 10 --gpu 3 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 arow.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/arow/OfficeHome_Rw_Rw_eps_14_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.0549 --step_size 0.0137 --pre_eps 0.0 --epochs 10 --gpu 3 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test --per-class-eval;
+python3 arow.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/arow/OfficeHome_Rw_Rw_eps_14_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.0549 --step_size 0.0137 --pre_eps 1.0 --epochs 10 --gpu 3 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test --per-class-eval;
+
+
+###
+
+python3 pgd_at.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/pgd/OfficeHome_Rw_Rw_eps_16_pre-eps_0.0_lr_0.01_ep_10_res_64 -i 500 --eps 0.06274 --step_size 0.01568 --pre_eps 0.0 --epochs 10 --gpu 0 --lr 0.01 --resize-size 64 --train-resizing res. --val-resizing res.;
+python3 pgd_at.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/pgd/OfficeHome_Rw_Rw_eps_16_pre-eps_0.0_lr_0.01_ep_10_res_64 -i 500 --eps 0.06274 --step_size 0.01568 --pre_eps 0.0 --epochs 10 --gpu 0 --lr 0.01 --resize-size 64 --train-resizing res. --val-resizing res. --phase test --per-class-eval;
+
+python3 pgd_at.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/pgd/OfficeHome_Rw_Rw_eps_16_pre-eps_1.0_lr_0.01_ep_10_res_64 -i 500 --eps 0.06274 --step_size 0.01568 --pre_eps 1.0 --epochs 10 --gpu 1 --lr 0.01 --resize-size 64 --train-resizing res. --val-resizing res.;
+python3 pgd_at.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/pgd/OfficeHome_Rw_Rw_eps_16_pre-eps_1.0_lr_0.01_ep_10_res_64 -i 500 --eps 0.06274 --step_size 0.01568 --pre_eps 1.0 --epochs 10 --gpu 1 --lr 0.01 --resize-size 64 --train-resizing res. --val-resizing res. --phase test --per-class-eval;
+
+
+python3 pgd_at.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/pgd/OfficeHome_Rw_Rw_eps_14_pre-eps_0.0_lr_0.01_ep_10_res_64 -i 500 --eps 0.0549 --step_size 0.0137 --pre_eps 0.0 --epochs 10 --gpu 2 --lr 0.01 --resize-size 64 --train-resizing res. --val-resizing res.;
+python3 pgd_at.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/pgd/OfficeHome_Rw_Rw_eps_14_pre-eps_0.0_lr_0.01_ep_10_res_64 -i 500 --eps 0.0549 --step_size 0.0137 --pre_eps 0.0 --epochs 10 --gpu 2 --lr 0.01 --resize-size 64 --train-resizing res. --val-resizing res. --phase test --per-class-eval;
+
+python3 pgd_at.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/pgd/OfficeHome_Rw_Rw_eps_14_pre-eps_1.0_lr_0.01_ep_10_res_64 -i 500 --eps 0.0549 --step_size 0.0137 --pre_eps 1.0 --epochs 10 --gpu 3 --lr 0.01 --resize-size 64 --train-resizing res. --val-resizing res.;
+python3 pgd_at.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/pgd/OfficeHome_Rw_Rw_eps_14_pre-eps_1.0_lr_0.01_ep_10_res_64 -i 500 --eps 0.0549 --step_size 0.0137 --pre_eps 1.0 --epochs 10 --gpu 3 --lr 0.01 --resize-size 64 --train-resizing res. --val-resizing res. --phase test --per-class-eval;
+
+
+####
+
+python3 pgd_at.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/pgd/OfficeHome_Rw_Rw_eps_20_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.07843 --step_size 0.0196 --pre_eps 0.0 --epochs 10 --gpu 0 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 pgd_at.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/pgd/OfficeHome_Rw_Rw_eps_20_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.07843 --step_size 0.0196 --pre_eps 1.0 --epochs 10 --gpu 0 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 pgd_at.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/pgd/OfficeHome_Rw_Rw_eps_20_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.07843 --step_size 0.0196 --pre_eps 0.0 --epochs 10 --gpu 0 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test --per-class-eval;
+python3 pgd_at.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/pgd/OfficeHome_Rw_Rw_eps_20_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.07843 --step_size 0.0196 --pre_eps 1.0 --epochs 10 --gpu 0 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test --per-class-eval;
+
+
+###
+
+python3 pgd_at.py data/officehome -d OfficeHome -s Ar -t Ar -a resnet50 --log logs/pgd/OfficeHome_Ar_Ar_eps_16_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.06274 --step_size 0.01568 --pre_eps 0.0 --epochs 10 --gpu 0 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 pgd_at.py data/officehome -d OfficeHome -s Ar -t Ar -a resnet50 --log logs/pgd/OfficeHome_Ar_Ar_eps_16_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.06274 --step_size 0.01568 --pre_eps 1.0 --epochs 10 --gpu 1 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 pgd_at.py data/officehome -d OfficeHome -s Ar -t Ar -a resnet50 --log logs/pgd/OfficeHome_Ar_Ar_eps_16_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.06274 --step_size 0.01568 --pre_eps 0.0 --epochs 10 --gpu 0 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test --per-class-eval;
+python3 pgd_at.py data/officehome -d OfficeHome -s Ar -t Ar -a resnet50 --log logs/pgd/OfficeHome_Ar_Ar_eps_16_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.06274 --step_size 0.01568 --pre_eps 1.0 --epochs 10 --gpu 1 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test --per-class-eval;
+
+
+####
+
+
+python3 pgd_at.py data/officehome -d OfficeHome -s Pr -t Pr -a resnet50 --log logs/pgd/OfficeHome_Pr_Pr_eps_16_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.06274 --step_size 0.01568 --pre_eps 0.0 --epochs 10 --gpu 3 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 pgd_at.py data/officehome -d OfficeHome -s Pr -t Pr -a resnet50 --log logs/pgd/OfficeHome_Pr_Pr_eps_16_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.06274 --step_size 0.01568 --pre_eps 1.0 --epochs 10 --gpu 3 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 pgd_at.py data/officehome -d OfficeHome -s Pr -t Pr -a resnet50 --log logs/pgd/OfficeHome_Pr_Pr_eps_16_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.06274 --step_size 0.01568 --pre_eps 0.0 --epochs 10 --gpu 3 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test --per-class-eval;
+python3 pgd_at.py data/officehome -d OfficeHome -s Pr -t Pr -a resnet50 --log logs/pgd/OfficeHome_Pr_Pr_eps_16_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.06274 --step_size 0.01568 --pre_eps 1.0 --epochs 10 --gpu 3 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test --per-class-eval;
+
+
+####
+
+python3 pgd_at.py data/domainnet -d DomainNet -s r -t r -a resnet50 --log logs/pgd/DomainNet_r_eps_8_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.0313725 --step_size 0.0078431 --pre_eps 0.0 --epochs 10 --gpu 0 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 pgd_at.py data/domainnet -d DomainNet -s r -t r -a resnet50 --log logs/pgd/DomainNet_r_eps_8_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.0313725 --step_size 0.0078431 --pre_eps 1.0 --epochs 10 --gpu 0 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 pgd_at.py data/domainnet -d DomainNet -s r -t r -a resnet50 --log logs/pgd/DomainNet_r_eps_8_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.0313725 --step_size 0.0078431 --pre_eps 0.0 --epochs 10 --gpu 0 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test --per-class-eval;
+python3 pgd_at.py data/domainnet -d DomainNet -s r -t r -a resnet50 --log logs/pgd/DomainNet_r_eps_8_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.0313725 --step_size 0.0078431 --pre_eps 1.0 --epochs 10 --gpu 0 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test --per-class-eval;
+
+
+python3 pgd_at.py data/domainnet -d DomainNet -s r -t r -a resnet50 --log logs/pgd/DomainNet_r_eps_12_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.047 --step_size 0.0117 --pre_eps 0.0 --epochs 10 --gpu 1 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 pgd_at.py data/domainnet -d DomainNet -s r -t r -a resnet50 --log logs/pgd/DomainNet_r_eps_12_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.047 --step_size 0.0117 --pre_eps 1.0 --epochs 10 --gpu 1 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 pgd_at.py data/domainnet -d DomainNet -s r -t r -a resnet50 --log logs/pgd/DomainNet_r_eps_12_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.047 --step_size 0.0117 --pre_eps 0.0 --epochs 10 --gpu 1 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test --per-class-eval;
+python3 pgd_at.py data/domainnet -d DomainNet -s r -t r -a resnet50 --log logs/pgd/DomainNet_r_eps_12_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.047 --step_size 0.0117 --pre_eps 1.0 --epochs 10 --gpu 1 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test --per-class-eval;
+
+
+python3 pgd_at.py data/domainnet -d DomainNet -s r -t r -a resnet50 --log logs/pgd/DomainNet_r_eps_4_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.01568 --step_size 0.003921 --pre_eps 0.0 --epochs 10 --gpu 2 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 pgd_at.py data/domainnet -d DomainNet -s r -t r -a resnet50 --log logs/pgd/DomainNet_r_eps_4_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.01568 --step_size 0.003921 --pre_eps 1.0 --epochs 10 --gpu 2 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 pgd_at.py data/domainnet -d DomainNet -s r -t r -a resnet50 --log logs/pgd/DomainNet_r_eps_4_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.01568 --step_size 0.003921 --pre_eps 0.0 --epochs 10 --gpu 2 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test --per-class-eval;
+python3 pgd_at.py data/domainnet -d DomainNet -s r -t r -a resnet50 --log logs/pgd/DomainNet_r_eps_4_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.01568 --step_size 0.003921 --pre_eps 1.0 --epochs 10 --gpu 2 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test --per-class-eval;
+
+python3 pgd_at.py data/domainnet -d DomainNet -s r -t r -a resnet50 --log logs/pgd/DomainNet_r_eps_6_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.023529 --step_size 0.005882 --pre_eps 0.0 --epochs 10 --gpu 3 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 pgd_at.py data/domainnet -d DomainNet -s r -t r -a resnet50 --log logs/pgd/DomainNet_r_eps_6_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.023529 --step_size 0.005882 --pre_eps 1.0 --epochs 10 --gpu 3 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res.;
+python3 pgd_at.py data/domainnet -d DomainNet -s r -t r -a resnet50 --log logs/pgd/DomainNet_r_eps_6_pre-eps_0.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.023529 --step_size 0.005882 --pre_eps 0.0 --epochs 10 --gpu 3 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test --per-class-eval;
+python3 pgd_at.py data/domainnet -d DomainNet -s r -t r -a resnet50 --log logs/pgd/DomainNet_r_eps_6_pre-eps_1.0_lr_0.01_ep_10_res_128 -i 500 --eps 0.023529 --step_size 0.005882 --pre_eps 1.0 --epochs 10 --gpu 3 --lr 0.01 --resize-size 128 --train-resizing res. --val-resizing res. --phase test --per-class-eval;

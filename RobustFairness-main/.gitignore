@@ -1,0 +1,15 @@
+*__pycache__
+*results*
+*/data
+*/logs
+*.pt
+*.pth
+*.pyc
+*FAT_results
+*.tar
+# *.txt
+*.ckpt
+*/*/*/data
+*.png
+FAT/Results/*
+TLlib_robust_fairness/examples/robust_fairness/logs
