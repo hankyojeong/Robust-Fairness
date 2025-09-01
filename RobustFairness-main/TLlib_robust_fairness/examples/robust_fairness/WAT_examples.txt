@@ -1,0 +1,29 @@
+# WAT.py 실행 예시
+
+# OfficeHome 데이터셋에서 Rw -> Rw (Real World 도메인)
+python WAT.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/wat/OfficeHome_Rw_Rw_eps_12_lr_0.01_ep_10 -i 500 --eps 12 --step-size 3 --epochs 10 --gpu 0 --lr 0.01
+
+# OfficeHome 데이터셋에서 Ar -> Cl (Art -> Clipart)
+python WAT.py data/officehome -d OfficeHome -s Ar -t Cl -a resnet50 --log logs/wat/OfficeHome_Ar_Cl_eps_8_lr_0.01_ep_100 -i 500 --eps 8 --step-size 2 --epochs 100 --gpu 0 --lr 0.01
+
+# OfficeHome 데이터셋에서 Pr -> Pr (Product 도메인)
+python WAT.py data/officehome -d OfficeHome -s Pr -t Pr -a resnet50 --log logs/wat/OfficeHome_Pr_Pr_eps_16_lr_0.01_ep_10 -i 500 --eps 16 --step-size 4 --epochs 10 --gpu 0 --lr 0.01
+
+# 테스트 모드로 실행 (학습된 모델 평가)
+python WAT.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/wat/OfficeHome_Rw_Rw_eps_12_lr_0.01_ep_10 -i 500 --eps 12 --step-size 3 --epochs 10 --gpu 0 --lr 0.01 --phase test --per-class-eval
+
+# 다른 도메인 조합들
+python WAT.py data/officehome -d OfficeHome -s Ar -t Ar -a resnet50 --log logs/wat/OfficeHome_Ar_Ar_eps_8_lr_0.01_ep_100 -i 500 --eps 8 --step-size 2 --epochs 100 --gpu 0 --lr 0.01
+
+# WAT 알고리즘 대신 vanilla TRADES 사용
+python WAT.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/trades/OfficeHome_Rw_Rw_eps_8_lr_0.01_ep_100 -i 500 --eps 8 --step-size 2 --epochs 100 --gpu 0 --lr 0.01 --alg trades
+
+# 다양한 epsilon 값으로 실험
+python WAT.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/wat/OfficeHome_Rw_Rw_eps_4_lr_0.01_ep_100 -i 500 --eps 4 --step-size 1 --epochs 100 --gpu 0 --lr 0.01
+python WAT.py data/officehome -d OfficeHome -s Rw -t Rw -a resnet50 --log logs/wat/OfficeHome_Rw_Rw_eps_20_lr_0.01_ep_100 -i 500 --eps 20 --step-size 5 --epochs 100 --gpu 0 --lr 0.01
+
+# OfficeHome 도메인들:
+# - Ar: Art
+# - Cl: Clipart  
+# - Pr: Product
+# - Rw: Real_World
